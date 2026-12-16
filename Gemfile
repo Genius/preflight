@@ -48,3 +48,5 @@ group :test, :development do
   gem 'pry-rails'
   gem 'pry-byebug'
 end
+
+gem "bugsnag", "~> 6.30"
